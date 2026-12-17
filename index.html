@@ -23,7 +23,15 @@
   Todo clique nos botões de WhatsApp dispara essa conversão e também envia
   o evento "clique_whatsapp" para o dataLayer (útil se usar o Tag Manager).
 =========================================================== -->
-<script>window.NRS_CONVERSAO = '';</script>
+<!-- Google tag (gtag.js) - Google Ads Nemias 154-994-1319 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-835269684"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-835269684');
+</script>
+<script>window.NRS_CONVERSAO = 'AW-835269684/MesVCMW67vMZELTopI4D';</script>
 
 <style>
 :root{
@@ -617,7 +625,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem, 1.3rem + 2.5
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: 'clique_whatsapp', posicao: posicao });
     if (typeof window.gtag === 'function' && window.NRS_CONVERSAO) {
-      window.gtag('event', 'conversion', { send_to: window.NRS_CONVERSAO });
+      window.gtag('event', 'conversion', { send_to: window.NRS_CONVERSAO, transport_type: 'beacon' });
     }
   }
 
